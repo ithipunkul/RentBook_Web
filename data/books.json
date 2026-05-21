@@ -1,0 +1,90 @@
+[
+  {
+    "id": "001",
+    "title": "เพชรพระอุมา",
+    "author": "พนมเทียน",
+    "genre": "ผจญภัย",
+    "cover": "linear-gradient(135deg, #8b5a3c 0%, #4a2f1a 100%)",
+    "rentalPrice": 30,
+    "rentalDays": 7,
+    "available": true,
+    "description": "นวนิยายผจญภัยอมตะของวงการวรรณกรรมไทย เรื่องราวการเดินทางในป่าลึกเพื่อค้นหาเพชรในตำนาน"
+  },
+  {
+    "id": "002",
+    "title": "สี่แผ่นดิน",
+    "author": "ม.ร.ว.คึกฤทธิ์ ปราโมช",
+    "genre": "วรรณกรรม",
+    "cover": "linear-gradient(135deg, #c49a6c 0%, #7b4f2e 100%)",
+    "rentalPrice": 25,
+    "rentalDays": 7,
+    "available": true,
+    "description": "วรรณกรรมไทยอมตะ บอกเล่าชีวิตหญิงไทยผ่าน 4 รัชกาล"
+  },
+  {
+    "id": "003",
+    "title": "ข้างหลังภาพ",
+    "author": "ศรีบูรพา",
+    "genre": "รักโรแมนติก",
+    "cover": "linear-gradient(135deg, #a0673f 0%, #5a3520 100%)",
+    "rentalPrice": 25,
+    "rentalDays": 7,
+    "available": true,
+    "description": "นวนิยายรักคลาสสิกของไทยที่ไม่มีวันลืม"
+  },
+  {
+    "id": "004",
+    "title": "ผู้ชนะสิบทิศ",
+    "author": "ยาขอบ",
+    "genre": "ประวัติศาสตร์",
+    "cover": "linear-gradient(135deg, #6b3e1f 0%, #2c1a0e 100%)",
+    "rentalPrice": 35,
+    "rentalDays": 10,
+    "available": true,
+    "description": "มหากาพย์ประวัติศาสตร์ของบุเรงนอง ผู้ครองสิบทิศ"
+  },
+  {
+    "id": "005",
+    "title": "บ้านเล็กในป่าใหญ่",
+    "author": "Laura Ingalls Wilder",
+    "genre": "วรรณกรรมเยาวชน",
+    "cover": "linear-gradient(135deg, #d4a574 0%, #8b5a3c 100%)",
+    "rentalPrice": 20,
+    "rentalDays": 7,
+    "available": true,
+    "description": "เรื่องราวอบอุ่นของครอบครัวในป่าใหญ่ เหมาะสำหรับทุกวัย"
+  },
+  {
+    "id": "006",
+    "title": "แฮร์รี่ พอตเตอร์",
+    "author": "J.K. Rowling",
+    "genre": "แฟนตาซี",
+    "cover": "linear-gradient(135deg, #7b4f2e 0%, #3a2010 100%)",
+    "rentalPrice": 40,
+    "rentalDays": 14,
+    "available": true,
+    "description": "การผจญภัยในโลกเวทมนตร์ของพ่อมดน้อย"
+  },
+  {
+    "id": "007",
+    "title": "เจ้าชายน้อย",
+    "author": "Antoine de Saint-Exupéry",
+    "genre": "ปรัชญา",
+    "cover": "linear-gradient(135deg, #c08552 0%, #6b3e1f 100%)",
+    "rentalPrice": 25,
+    "rentalDays": 7,
+    "available": true,
+    "description": "เรื่องสั้นเชิงปรัชญาที่อ่อนโยนและงดงาม"
+  },
+  {
+    "id": "008",
+    "title": "ชีวิตติดปีก",
+    "author": "ดร.วรภัทร์ ภู่เจริญ",
+    "genre": "พัฒนาตนเอง",
+    "cover": "linear-gradient(135deg, #b8865a 0%, #5a3520 100%)",
+    "rentalPrice": 30,
+    "rentalDays": 7,
+    "available": true,
+    "description": "หนังสือสร้างแรงบันดาลใจในการใช้ชีวิต"
+  }
+]

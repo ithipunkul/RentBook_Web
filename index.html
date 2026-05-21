@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share Book — ร้านหนังสือเช่าออนไลน์</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-grid">
+      <div class="search-wrapper">
+        <label class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input id="search-input" type="search" placeholder="ค้นหาหนังสือ ผู้แต่ง หรือหมวด...">
+        </label>
+      </div>
+
+      <div>
+        <h1 class="shop-name">Share <span class="ampersand">&</span> Book</h1>
+        <div class="shop-tagline">ร้านหนังสือเช่า · since 1999</div>
+      </div>
+
+      <nav class="header-right" id="member-slot"></nav>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="section-title">หนังสือแนะนำประจำสัปดาห์</h2>
+    <p class="section-subtitle">เลือกหนังสือเล่มโปรดของคุณ แล้วเริ่มอ่านได้ทันที</p>
+    <div class="section-divider"><span>❦</span></div>
+
+    <section id="book-grid" class="book-grid">
+      <!-- Books rendered by JS -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © Share Book · ร้านหนังสือเช่าเล็กๆ สำหรับนักอ่านทุกคน
+    <span style="margin:0 0.5rem;">·</span>
+    <a href="admin.html" style="color:var(--color-wood-light); opacity:0.6; font-size:0.8rem;">Admin</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

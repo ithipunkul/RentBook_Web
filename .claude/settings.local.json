@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Vs_code\\\\RentBook_Web\" -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object FullName)",
+      "PowerShell(Get-ChildItem \"C:\\\\Vs_code\\\\RentBook_Web\" -Recurse -File | ForEach-Object { $_.FullName })"
+    ]
+  }
+}

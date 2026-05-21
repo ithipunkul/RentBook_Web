@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบ — Share Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-grid">
+      <div class="search-wrapper">
+        <a href="index.html" class="btn btn-secondary" style="padding:0.5rem 1rem; font-size:0.9rem;">← หน้าหลัก</a>
+      </div>
+      <div>
+        <h1 class="shop-name">Share <span class="ampersand">&</span> Book</h1>
+        <div class="shop-tagline">ร้านหนังสือเช่า · since 1999</div>
+      </div>
+      <nav class="header-right" id="member-slot"></nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="login-section" class="payment-container" style="max-width:600px;">
+      <h2 class="payment-title">เข้าสู่ระบบ</h2>
+      <p class="payment-subtitle">กรอกข้อมูลส่วนตัวเพื่อเริ่มเช่าหนังสือ</p>
+
+      <form id="login-form" class="register-form" novalidate>
+        <div class="form-row">
+          <label>
+            <span>ชื่อ <em>*</em></span>
+            <input name="firstName" type="text" required placeholder="เช่น สมชาย">
+          </label>
+          <label>
+            <span>นามสกุล <em>*</em></span>
+            <input name="lastName" type="text" required placeholder="เช่น ใจดี">
+          </label>
+        </div>
+
+        <label>
+          <span>ที่อยู่ <em>*</em></span>
+          <textarea name="address" rows="3" required placeholder="บ้านเลขที่ / ถนน / แขวง / เขต / จังหวัด / รหัสไปรษณีย์"></textarea>
+        </label>
+
+        <label>
+          <span>เบอร์โทร <em>*</em></span>
+          <input name="phone" type="tel" required placeholder="0812345678" pattern="[0-9- ]{9,15}">
+        </label>
+
+        <div class="register-actions">
+          <a href="index.html" class="btn btn-secondary">← ยกเลิก</a>
+          <button type="submit" class="btn btn-primary btn-large">
+            เข้าสู่ระบบ
+          </button>
+        </div>
+
+        <p style="text-align:center; margin-top:1rem; color:var(--color-text-muted); font-size:0.9rem;">
+          การเข้าสู่ระบบนี้ไม่มีค่าใช้จ่าย · อยากเช่าฟรีไม่จำกัด? <br>
+          สมัครสมาชิกได้หลังเข้าสู่ระบบที่หน้าโปรไฟล์
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © Share Book · ร้านหนังสือเช่าเล็กๆ สำหรับนักอ่านทุกคน
+    <span style="margin:0 0.5rem;">·</span>
+    <a href="admin.html" style="color:var(--color-wood-light); opacity:0.6; font-size:0.8rem;">Admin</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
